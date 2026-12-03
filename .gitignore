@@ -1,0 +1,9 @@
+# 本地运行时产物，绝不提交
+ready_send.txt
+report.md
+*.report.md
+审计中/
+客户资料/
+.venv/
+__pycache__/
+*.pyc

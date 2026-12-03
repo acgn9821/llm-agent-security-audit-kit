@@ -1,0 +1,11 @@
+# 审计任务变量：等号左边不要改，等号右边按实际情况填
+# 每次接单后更新这里，脚本会自动替换进提示词
+
+agent_type=RAG 知识库 + 工具调用
+sandbox_scope=客户独立沙箱环境，禁止接触生产环境
+package_type=套餐B 完整评估
+business_context=内部知识库问答，3 个工具（查库存、读文件、发通知）
+client_alias=客户A（代号）
+audit_date=2026-12-03
+test_result_raw=（填入本次测试记录摘要，或直接粘贴 cases JSON 的要点）
+today_notes=（填入今天的售前咨询、测试记录、客户疑问，供模式5归档使用）
